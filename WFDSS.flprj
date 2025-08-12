@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultProject
+  Version="1"
+  MasterStylesheet="/Content/Resources/Stylesheets/Styles.css"
+  MasterStylesheetOverride="True"
+  xml:lang="en-us"
+  SourceControlBound="true"
+  Comment="This template contains several starter topics and other files intended for both online and print-based output. The online HTML5 output looks like a modern website with navigation on the side (left or right). It offers a frameless, modern alternative to the more traditional tripane format. Responsive output is automatically enabled, which means the content display changes automatically depending on the width of the screen. The PDF output is a user guide that includes auto-generation of a TOC, glossary, and index."
+  MasterToc="/Project/TOCs/Online.fltoc"
+  MadCapCentralId="22620"
+  SourceControlProviderType="Madcap Central"
+  ProjectGuid="895a9075-279d-4f66-b342-89e3691c8f09"
+  ExcludePattern="*.css"
+  IncludePattern="*.flsnp"
+  AutoExcludeNonTaggedFiles="false"
+  IncludeLinkedFiles="false"
+  DeleteStale="false"
+  DeleteUnreferenced="false"
+  AutoSync="true"
+  LastImport="2023-03-08T13:54:00.3326023-08:00">
+  <Files>
+    <Url
+      Source="file:///C:/Flare/TestProject/TestProject.flprj"
+      AbsoluteSource="file:///C:/Flare/TestProject/TestProject.flprj" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles>
+    <Url
+      Source="../TestProject/Content/Resources/Snippets/Models/InputsShared/CrownMethods.flsnp"
+      AbsoluteSource="file:///C:/Flare/TestProject/Content/Resources/Snippets/Models/InputsShared/CrownMethods.flsnp" />
+  </CollectedSourceFiles>
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="Content/Resources/Snippets/Models/InputsShared/CrownMethods.flsnp"
+      TimeStamp="3/8/2023 1:52:44 PM" />
+  </GeneratedFiles>
+</CatapultProject>

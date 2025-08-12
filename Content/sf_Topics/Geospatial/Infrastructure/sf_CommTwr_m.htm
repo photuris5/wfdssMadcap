@@ -1,0 +1,277 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" MadCap:searchable="False">
+    <head>
+        <link href="../../../Resources/TableStyles/Alternate-Row-Color.css" rel="stylesheet" MadCap:stylesheetType="table" />
+    </head>
+    <body>
+        <h1>Communication Towers</h1>
+        <div class="notificationImportant" MadCap:conditions="sf_FireApp.IFTDSS">
+            <MadCap:snippetBlock src="../../../Resources/sf_SharedSnippets/sf_geospatial/sf_disclaimer.flsnp" />
+        </div>
+        <div class="warning" MadCap:conditions="sf_FireApp.WFDSS">
+            <MadCap:snippetBlock src="../../../Resources/sf_SharedSnippets/sf_geospatial/sf_disclaimer.flsnp" />
+        </div>
+        <h2>Overview</h2>
+        <p>This data layer merges communication sites from the NPS, BLM and USFS, and eight HIFLD Open Data layers. The dataset includes points from the conterminous US, Alaska, Hawaii, and Puerto Rico.</p>
+        <h2>Data Input</h2>
+        <p>Data comes from the following sources and layers:</p>
+        <h3>HIFLD</h3>
+        <p>Source: <a href="https://hifldgeoplatform.hub.arcgis.com/search?groupIds=65847c150c8449649bd33a74a0e1050b" target="_blank">https://hifldgeoplatform.hub.arcgis.com/search?groupIds=65847c150c8449649bd33a74a0e1050b <i class="fa fa-external-link" aria-hidden="true"></i></a></p>
+        <ul>
+            <li>
+                <p>Antenna Structure Registration</p>
+            </li>
+            <li>
+                <p>Broadband Radio Service</p>
+            </li>
+            <li>
+                <p>Cellular Towers</p>
+            </li>
+            <li>
+                <p>Land Mobile - Commercial</p>
+            </li>
+            <li>
+                <p>Land Mobile – Private</p>
+            </li>
+            <li>
+                <p>Land Mobile - Broadcast</p>
+            </li>
+            <li>
+                <p>Microwave Service</p>
+            </li>
+            <li>
+                <p>Paging Transmission</p>
+            </li>
+        </ul>
+        <h3>BLM  </h3>
+        <p>Source: BLM National Operations Center</p>
+        <ul>
+            <li>
+                <p>Communications Building</p>
+            </li>
+        </ul>
+        <h3>NPS</h3>
+        <p>Source: <a href="https://nifc.maps.arcgis.com/home/item.html?id=9acab3e9a58f4667853b77ab75a265bd" target="_blank">https://nifc.maps.arcgis.com/home/item.html?id=9acab3e9a58f4667853b77ab75a265bd <i class="fa fa-external-link" aria-hidden="true"></i></a></p>
+        <ul>
+            <li>
+                <p>CommSite</p>
+            </li>
+        </ul>
+        <h3>USFS</h3>
+        <p>Source (Internal Only): <a href="https://apps.fs.usda.gov/arcn/rest/services/EDW/EDW_RadioCommunications_01/MapServer" target="_blank">https://apps.fs.usda.gov/arcn/rest/services/EDW/EDW_RadioCommunications_01/MapServer <i class="fa fa-external-link" aria-hidden="true"></i></a></p>
+        <ul>
+            <li>
+                <p>Radio Repeater Site</p>
+            </li>
+            <li>
+                <p>Radio Base Site</p>
+            </li>
+            <li>
+                <p>Radio Secondary Base Site</p>
+            </li>
+            <li>
+                <p>Radio Aviation Site</p>
+            </li>
+            <li>
+                <p>Radio Link Site</p>
+            </li>
+        </ul>
+        <h2>Data Processing</h2>
+        <p>Attributes were stripped from this data layer. Only fields indicating the tower type, the Tower ID#, the necessary FID, and the shape field were included. Data points that were outside of the WFDSS Geographic Area Boundary  not included in dataset. The Tower ID field was created from a combination of the UniqSysID and LocNum for the HILFD data, CN for USFS data, FMSS_ID for the NPS data, and FAMS ID for the BLM data. The final dataset was re-projected using the "GCS" coordinate system, and the datum "North American Datum 83".</p>
+        <h3>Data Information</h3>
+        <table style="width: 100%;mc-table-style: url('../../../Resources/TableStyles/Alternate-Row-Color.css');caption-side: top;" class="TableStyle-Alternate-Row-Color" cellspacing="21">
+            <col class="TableStyle-Alternate-Row-Color-Column-Column1" style="" />
+            <col class="TableStyle-Alternate-Row-Color-Column-Column1" style="" />
+            <tbody>
+                <tr class="TableStyle-Alternate-Row-Color-Body-Body1">
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body1" style="font-weight: bold;">Sources</td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyD-Column1-Body1">HIFLD, BLM, NPA, USFS</td>
+                </tr>
+                <tr class="TableStyle-Alternate-Row-Color-Body-Body2">
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body2" style="font-weight: bold;">Extent</td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyD-Column1-Body2">National (Clipped to the US Census Tiger Boundaries)</td>
+                </tr>
+                <tr class="TableStyle-Alternate-Row-Color-Body-Body1">
+                    <td class="TableStyle-Alternate-Row-Color-BodyB-Column1-Body1" style="font-weight: bold;">Projection/Datum</td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyA-Column1-Body1">GCS, NAD 83</td>
+                </tr>
+            </tbody>
+        </table>
+        <h2>GIS Team Contacts for Communication Towers</h2>
+        <p>The Communication Towers data comes to <MadCap:variable name="General.ProductName" /> from the Wildland Fire Decision Support System (WFDSS) Data Team. Their contact information is displayed below.</p>
+        <p>The WFDSS application is "data rich". It requires data which is spatially oriented and graphically displays information to support wildland fire and other natural resource decisions. Due to the type and number of interagency spatial data sets required in April 2009 an interagency GIS Team was formed to provide data support for WFDSS. This Team is responsible for acquiring, consolidating, and validating their agency spatial and tabular data. In addition this team developed and maintained communications among local, regional, and national agency personnel to improve the collection process and provide explicit guidance on data needs. The members of the WFDSS GIS Team are:</p>
+        <table style="width: 100%;mc-table-style: url('../../../Resources/TableStyles/Alternate-Row-Color.css');" class="TableStyle-Alternate-Row-Color" cellspacing="21">
+            <col style="width: 20%;" class="TableStyle-Alternate-Row-Color-Column-Column1" />
+            <col style="width: 20%;" class="TableStyle-Alternate-Row-Color-Column-Column1" />
+            <col style="width: 20%;" class="TableStyle-Alternate-Row-Color-Column-Column1" />
+            <col style="width: 20%;" class="TableStyle-Alternate-Row-Color-Column-Column1" />
+            <col style="width: 20%;" class="TableStyle-Alternate-Row-Color-Column-Column1" />
+            <thead>
+                <tr class="TableStyle-Alternate-Row-Color-Head-Header1">
+                    <th class="TableStyle-Alternate-Row-Color-HeadE-Column1-Header1">Name</th>
+                    <th class="TableStyle-Alternate-Row-Color-HeadE-Column1-Header1">Agency</th>
+                    <th class="TableStyle-Alternate-Row-Color-HeadE-Column1-Header1">Position</th>
+                    <th class="TableStyle-Alternate-Row-Color-HeadE-Column1-Header1">Phone</th>
+                    <th class="TableStyle-Alternate-Row-Color-HeadD-Column1-Header1">Email</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="TableStyle-Alternate-Row-Color-Body-Body1">
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body1">
+                        <p class="table-text">Amanda Rumsey</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body1">
+                        <p class="table-text">WFMRDA</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body1">
+                        <p class="table-text">Data Scientist</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body1">
+                        <p class="table-text">208-830-0160</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyD-Column1-Body1">
+                        <p class="table-text">amanda.rumsey@nps.gov</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-Alternate-Row-Color-Body-Body2">
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body2">
+                        <p class="table-text">Jonah Vaughn</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body2">
+                        <p class="table-text">WFMRDA</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body2">
+                        <p class="table-text">GIS&#160;Specialist</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body2">
+                        <p class="table-text">406-531-4701</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyD-Column1-Body2">
+                        <p class="table-text">jonah.e.vaughn@usda.gov</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-Alternate-Row-Color-Body-Body1">
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body1">
+                        <p class="table-text">Susan McClendon</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body1">
+                        <p class="table-text">WFMRDA</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body1">
+                        <p class="table-text">GIS&#160;Specialist</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body1">
+                        <p class="table-text">208-258-4244</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyD-Column1-Body1">
+                        <p class="table-text">susan.mcclendon@nps.gov</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-Alternate-Row-Color-Body-Body2">
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body2">
+                        <p class="table-text">Jennifer L. Jenkins</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body2">
+                        <p class="table-text">BLM-AFS</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body2">
+                        <p class="table-text">GIS Specialist</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body2">
+                        <p class="table-text">907-356-5587</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyD-Column1-Body2">
+                        <p class="table-text">jljenkins@blm.gov</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-Alternate-Row-Color-Body-Body1">
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body1">
+                        <p class="table-text">Julie Osterkamp</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body1">
+                        <p class="table-text">BLM - NIFC</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body1">
+                        <p class="table-text">Natural Resource Specialist</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body1">
+                        <p class="table-text">801-520-8702</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyD-Column1-Body1">
+                        <p class="table-text">josterkamp@blm.gov</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-Alternate-Row-Color-Body-Body2">
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body2">
+                        <p class="table-text">Joseph Kafka</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body2">
+                        <p class="table-text">BIA - NIFC</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body2">
+                        <p class="table-text">Fire Management Specialist</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body2">
+                        <p class="table-text">208-387-5572</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyD-Column1-Body2">
+                        <p class="table-text">joseph_kafka@bia.gov</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-Alternate-Row-Color-Body-Body1">
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body1">
+                        <p class="table-text">Skip Edel</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body1">
+                        <p class="table-text">NPS-NIFC</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body1">
+                        <p class="table-text">Fire-GIS Program Lead</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body1">
+                        <p class="table-text">303-969-2947</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyD-Column1-Body1">
+                        <p class="table-text">skip_edel@nps.gov</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-Alternate-Row-Color-Body-Body2">
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body2">
+                        <p class="table-text">Cole Belongie</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body2">
+                        <p class="table-text">USFS-NIFC</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body2">
+                        <p class="table-text">Data Coordinator</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyE-Column1-Body2">
+                        <p class="table-text">208-488-5246</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyD-Column1-Body2">
+                        <p class="table-text">cole.belongie@usda.gov</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-Alternate-Row-Color-Body-Body1">
+                    <td class="TableStyle-Alternate-Row-Color-BodyB-Column1-Body1">
+                        <p class="table-text">Andrew Bailey</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyB-Column1-Body1">
+                        <p class="table-text">USFWS-NIFC</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyB-Column1-Body1">
+                        <p class="table-text">National Fire Planner</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyB-Column1-Body1">
+                        <p class="table-text">208-387-5345</p>
+                    </td>
+                    <td class="TableStyle-Alternate-Row-Color-BodyA-Column1-Body1">
+                        <p class="table-text">andrew_bailey@fws.gov</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <MadCap:snippetBlock src="../../../Resources/sf_SharedSnippets/sf_geospatial/sf_TermsOfUse.flsnp" />
+        <p>Last&#160;Updated 6-3-2024</p>
+    </body>
+</html>

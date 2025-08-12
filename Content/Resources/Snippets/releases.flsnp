@@ -1,0 +1,810 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">
+    <head>
+    </head>
+    <body>
+        <MadCap:dropDown>
+            <MadCap:dropDownHead>
+                <MadCap:dropDownHotspot>WFDSS v1.0.4.1 Release Notes (08/12/2025)</MadCap:dropDownHotspot>
+            </MadCap:dropDownHead>
+            <MadCap:dropDownBody>
+                <h2>Fixes</h2>
+                <h3>Map Basics</h3>
+                <ul>
+                    <li>
+                        <p>Fixed a bug that prevented the Print Map feature from working in Production after the 1.0.3 release.</p>
+                    </li>
+                </ul>
+                <h2>Features/Improvements</h2>
+                <h3>Environmental Setup</h3>
+                <ul>
+                    <li>
+                        <p>Improved error logging for services</p>
+                    </li>
+                </ul>
+                <h3>Technical Debt</h3>
+                <ul>
+                    <li>
+                        <p>The application was upgraded to ArcGIS Server v.11.5.</p>
+                    </li>
+                </ul>
+            </MadCap:dropDownBody>
+        </MadCap:dropDown>
+        <MadCap:dropDown>
+            <MadCap:dropDownHead>
+                <MadCap:dropDownHotspot>WFDSS v1.0.4 Release Notes (08/01/2025)</MadCap:dropDownHotspot>
+            </MadCap:dropDownHead>
+            <MadCap:dropDownBody>
+                <h2>Features/Improvements</h2>
+                <h3>Analysis General</h3>
+                <ul>
+                    <li>
+                        <p>Updated the application to connect to the Fire Modeling Service Framework (FMSF) Version 2.0.</p>
+                    </li>
+                </ul>
+                <h3>FSPro</h3>
+                <ul>
+                    <li>
+                        <p>Ensures all the FSPro outputs (burn probability, average flame length, average arrival time) properly display on the map with FMFS V2.</p>
+                    </li>
+                </ul>
+            </MadCap:dropDownBody>
+        </MadCap:dropDown>
+        <MadCap:dropDown>
+            <MadCap:dropDownHead>
+                <MadCap:dropDownHotspot>WFDSS v1.0.3 Release Notes (07/28/2025)</MadCap:dropDownHotspot>
+            </MadCap:dropDownHead>
+            <MadCap:dropDownBody>
+                <h2>Fixes</h2>
+                <h3>Analysis Actions</h3>
+                <ul>
+                    <li>
+                        <p>Ensured that Analysis Notes are saved and viewable in Analysis Requests.</p>
+                    </li>
+                    <li>
+                        <p>Fixed an error causing analysis failures when a user deleted a cell value in the Winds Matrix of an FSPro.</p>
+                    </li>
+                </ul>
+                <h3>Analysis General</h3>
+                <ul>
+                    <li>
+                        <p>Ensured the ERC Class data remains visible on the Weather Tab after an FSPro run is submitted.</p>
+                    </li>
+                    <li>
+                        <p>Fixed an issue in which fuel moisture values in the FSPro ERC Classes were not consistent; initially using 1300 observation values and subsequently displaying all hours observation values.</p>
+                    </li>
+                    <li>
+                        <p>Fixed a bug that labeled landscapes with having "No Rules" even when the landscapes did have edit rules applied on the Run/Results subtab of an Analysis.</p>
+                    </li>
+                    <li>
+                        <p>Fixed a bug that gave an Incident Editor a Red Error message when requesting an FSPro run.</p>
+                    </li>
+                    <li>
+                        <p>Fixed an issue that caused user edited values for ERCs and Winds in FSPro to sometimes default to the original values.</p>
+                    </li>
+                </ul>
+                <h3>Decision General</h3>
+                <ul>
+                    <li>
+                        <p>Fixed an issue that allowed for editing of the Organization Assessment while the Relative Risk section was not marked Ready for Publication.</p>
+                    </li>
+                </ul>
+                <h3>FSPro</h3>
+                <ul>
+                    <li>
+                        <p>Fixed an issue causing the RAWS stations selected in one incident to pre-populate in a subsequent incident.</p>
+                    </li>
+                    <li>
+                        <p>Fixed an issue to ensure ERC Class values edited in the user interface are used in the modeling service.</p>
+                    </li>
+                    <li>
+                        <p>Fixed an issue in which an additional day was added to the start date of an FSPro analysis if a forecast was not used.</p>
+                    </li>
+                    <li>
+                        <p>Fixed an issue that prevented the RAWS station list for FSPro modeling from updating to the incident's location if an analyst navigated between incidents in one session.</p>
+                    </li>
+                    <li>
+                        <p>Fixed a bug that sometimes prevented the Wind data in an FSPro run from being retained.</p>
+                    </li>
+                    <li>
+                        <p>Fixed an issue in which the dates selected for FSPro Winds generation would default to the whole year after the user generated the Wind Matrix.</p>
+                    </li>
+                </ul>
+                <h3>Landscape Rules</h3>
+                <ul>
+                    <li>
+                        <p>Fixed a bug that caused LCPs to fail if there were many landscape edits.</p>
+                    </li>
+                </ul>
+                <h3>Map Layers</h3>
+                <ul>
+                    <li>
+                        <p>Fixed a bug preventing the downloading of shapes that had a colon in the shape name.</p>
+                    </li>
+                </ul>
+                <h3>Map Performance</h3>
+                <ul>
+                    <li>
+                        <p>Fixed a bug causing the Print Map feature to not function if the map has more than one FSPro Flame Length displayed.</p>
+                    </li>
+                </ul>
+                <h3>PDF Generator</h3>
+                <ul>
+                    <li>
+                        <p>Fixed an issue in which the Recommended Organization in the PDF decision did not always match the User Interface in the application.</p>
+                    </li>
+                    <li>
+                        <p>Fixed a bug that copied the verbiage and text entered into the Fuel Conditions text box of Relative Risk to the Infrastructure/Natural/Cultural Concerns text box in the PDF of the decision.</p>
+                    </li>
+                    <li>
+                        <p>Fixed an issue in which an unpaired quote in the language associated with Spatial Fire Planning Shapes caused corrupted decisions.</p>
+                    </li>
+                </ul>
+                <h3>UI Basics</h3>
+                <ul>
+                    <li>
+                        <p>Subtabs on the Support Tab used by Support Role now identify which tab the user is on.</p>
+                    </li>
+                </ul>
+                <h2>Features/Improvements</h2>
+                <h3>508 Compliance &amp; UI Standards</h3>
+                <ul>
+                    <li>
+                        <p>Tested 508 compliance in the following areas of the application: Organization Assessment and Complexity, Decision Approval &amp; Assessment.</p>
+                    </li>
+                    <li>
+                        <p>Assessed the following areas for 508 compliance: Incident Info, Analysis-New Analysis, Existing Analyses, and Strategy.</p>
+                    </li>
+                </ul>
+                <h3>Analysis Actions</h3>
+                <ul>
+                    <li>
+                        <p>Ensured Analysis Notes remain with Analysis Requests.</p>
+                    </li>
+                </ul>
+                <h3>Analysis General</h3>
+                <ul>
+                    <li>
+                        <p>Fixed an issue causing a note associated with an analysis request to not save consistently.</p>
+                    </li>
+                    <li>
+                        <p>Added a link to the LANDFIRE website in the Landscape tab for analysis to facilitate verification of availability of ModFis fuel model data.</p>
+                    </li>
+                    <li>
+                        <p>Ensure the Current Year ERC values after the Start Date of an FSPro are not included in the Input File.</p>
+                    </li>
+                </ul>
+                <h3>Chart and Image Integration</h3>
+                <ul>
+                    <li>
+                        <p>Ensures the Windrose Chart in FSPro is properly updated when users change weather parameters.</p>
+                    </li>
+                </ul>
+                <h3>Cleanup</h3>
+                <ul>
+                    <li>
+                        <p>Corrected the "Mimic Role" function that Support Role uses to ensure proper functionality.</p>
+                    </li>
+                </ul>
+                <h3>Decision Approval Assessment</h3>
+                <ul>
+                    <li>
+                        <p>Made the Incident Info Tab read only when an Incident is declared out.</p>
+                    </li>
+                </ul>
+                <h3>FSPro</h3>
+                <ul>
+                    <li>
+                        <p>The Weather Tab of the FSPro model has been refactored to improve user experience and performance.</p>
+                    </li>
+                    <li>
+                        <p>Updated the FSPro Input file to be compliant with FMSF 2.0.</p>
+                    </li>
+                    <li>
+                        <p>Adjusted the User Interface of FSPro ERC Classes to meet the requirements of FMFS 2.0.</p>
+                    </li>
+                    <li>
+                        <p>Updated the Analysis Results tab to list the FMFS ID number under the status accordion.</p>
+                    </li>
+                    <li>
+                        <p>Updated the FSPro minimum ERC Stream to allow a zero value.</p>
+                    </li>
+                    <li>
+                        <p>Adjusted the input file for FSPro to ensure only integers are used for ERC to support changes in the Fire Modeling Service Framework.</p>
+                    </li>
+                </ul>
+                <h3>Map Layers</h3>
+                <ul>
+                    <li>
+                        <p>Updated the Snag Hazard to include all categories and ensured it populates correctly in the Spatial Inventory.</p>
+                    </li>
+                    <li>
+                        <p>Updated the URL for Infrastructure - Utilities and Transportation.</p>
+                    </li>
+                    <li>
+                        <p>Updated the service URL for Incident Strategic Alignment Process (ISAP).</p>
+                    </li>
+                </ul>
+                <h3>Technical Debt Cleanup</h3>
+                <ul>
+                    <li>
+                        <p>Made adjustments to improve diagnosing errors and other failures by capturing needed details in the logging.</p>
+                    </li>
+                </ul>
+                <h3>UI Basics</h3>
+                <ul>
+                    <li>
+                        <p>The column header for Recommended Organization was updated to Unit Recommended Organization on the My Home tab.</p>
+                    </li>
+                    <li>
+                        <p>Users receive a warning message if they try to navigate away from the User Profile tabs without saving their work.</p>
+                    </li>
+                    <li>
+                        <p>Users receive a warning message if they try to navigate away from the Strategy tabs without saving their work.</p>
+                    </li>
+                    <li>
+                        <p>Updated the warning message users receive if they navigate off a page with unsaved changes so that is it more clear what action to take in order to save edits vs. abandon changes.</p>
+                    </li>
+                    <li>
+                        <p>Bulleted Lists have been re-enabled; PDFs of the Decision content will now function with bullets.</p>
+                    </li>
+                    <li>
+                        <p>Users receive a warning message if they try to navigate away from the Decision Approval/Assessment tabs without saving their work.</p>
+                    </li>
+                    <li>
+                        <p>Users receive a warning message if they try to navigate away from the Organization Assessment tabs without saving their work.</p>
+                    </li>
+                    <li>
+                        <p>Users receive a warning message if they try to navigate away from the Relative Risk tab without saving their work.</p>
+                    </li>
+                    <li>
+                        <p>Users receive a warning message if they try to navigate away from the Analysis tabs without saving their work.</p>
+                    </li>
+                    <li>
+                        <p>The button used to create and download shapes has renamed to “Download” to make it more clear for users.</p>
+                    </li>
+                </ul>
+                <h3>User Role Access</h3>
+                <ul>
+                    <li>
+                        <p>Fixed a bug allowing Editors who are Non-Collaborators to switch On/Off the Ready for Publication toggles.</p>
+                    </li>
+                    <li>
+                        <p>Ensured Editor, non-Collaborator users are not able to create 'Analysis' or 'Request for Analysis'.</p>
+                    </li>
+                </ul>
+            </MadCap:dropDownBody>
+        </MadCap:dropDown>
+        <MadCap:dropDown>
+            <MadCap:dropDownHead>
+                <MadCap:dropDownHotspot>WFDSS v1.0.2.3 Release Notes (07/18/2025)</MadCap:dropDownHotspot>
+            </MadCap:dropDownHead>
+            <MadCap:dropDownBody>
+                <h2>Features/Improvements</h2>
+                <h3>Map Layers</h3>
+                <ul>
+                    <li>
+                        <p>Adjusted the default setting for the Analysis Layers; they now default to "off" on the Incident Map, users will need to turn them "on" to view. </p>
+                    </li>
+                </ul>
+            </MadCap:dropDownBody>
+        </MadCap:dropDown>
+        <MadCap:dropDown>
+            <MadCap:dropDownHead>
+                <MadCap:dropDownHotspot>WFDSS v1.0.2.1 Release Notes (07/03/2025)</MadCap:dropDownHotspot>
+            </MadCap:dropDownHead>
+            <MadCap:dropDownBody>
+                <h2>Fixes</h2>
+                <h3>Landscape Rules</h3>
+                <ul>
+                    <li>
+                        <p>Fixed a bug resulting in an error from the Landscape Product Service if an LCP did not have an edit rule.</p>
+                    </li>
+                </ul>
+            </MadCap:dropDownBody>
+        </MadCap:dropDown>
+        <MadCap:dropDown>
+            <MadCap:dropDownHead>
+                <MadCap:dropDownHotspot>WFDSS v1.0.2 Release Notes (06/12/2025)</MadCap:dropDownHotspot>
+            </MadCap:dropDownHead>
+            <MadCap:dropDownBody>
+                <h2>Fixes</h2>
+                <h3>Analysis</h3>
+                <ul>
+                    <li>
+                        <p>The options to use Fuel Model V, W, X, Z for ERC Classes have been removed in FSPro ERC Classes; at this time ERC Y is the only suitable option for FSPro modeling.</p>
+                    </li>
+                    <li>
+                        <p>Added analysis status name to notes title in brackets.</p>
+                    </li>
+                </ul>
+                <h3>Map Layers</h3>
+                <ul>
+                    <li>
+                        <p>Set a character limit for "Feature Name" to prevent issues with map Mask Layers.</p>
+                    </li>
+                </ul>
+                <h3>PDF Generator</h3>
+                <ul>
+                    <li>
+                        <p>Fixed an issue that prevented the Decision PDF from creating if there were bulleted lists in any part of the decision text.</p>
+                    </li>
+                </ul>
+                <h3>UI Basics</h3>
+                <ul>
+                    <li>
+                        <p>Fixed one issue preventing users from uploading zip files that had a period in the file name.</p>
+                    </li>
+                </ul>
+                <h2>Features/Improvements</h2>
+                <h3>508 Compliance &amp; UI Standards</h3>
+                <ul>
+                    <li>
+                        <p>Tested the WFDSS Homepage for 508 Compliance.</p>
+                    </li>
+                </ul>
+                <h3>Analysis</h3>
+                <ul>
+                    <li>
+                        <p>Added ability to download a zipped .tif file of the landscape from the Landscape tab of an FSPro run.</p>
+                    </li>
+                </ul>
+                <h3>Cleanup</h3>
+                <ul>
+                    <li>
+                        <p>Added System Access Renewal Date to user profile view.</p>
+                    </li>
+                    <li>
+                        <p>Removed the requirement for a 'Protection Objective' in the Strategic Assessment Tab of a Decision.</p>
+                    </li>
+                    <li>
+                        <p>Updated Risk Management Assistance link and added Interagency Spatial Fire Planning Service link.</p>
+                    </li>
+                    <li>
+                        <p>Changed error validation on Strategic Assessment tab, system no longer requires a Protection Objective be included in a decision.</p>
+                    </li>
+                </ul>
+                <h3>Core Application</h3>
+                <ul>
+                    <li>
+                        <p>Updated microservices to ensure proper functionality.</p>
+                    </li>
+                </ul>
+                <h3>Decision Approval Assessment</h3>
+                <ul>
+                    <li>
+                        <p>Made Decision/Approval Tab read only when a fire is declared out.</p>
+                    </li>
+                    <li>
+                        <p>Made Organization Assessment components read only when a fire is declared out.</p>
+                    </li>
+                    <li>
+                        <p>Made Strategy Tab read only when a fire is declared out.</p>
+                    </li>
+                    <li>
+                        <p>Ensured the Analysis Tab is available when a fire is declared out; Ready for Publish and Summary are read only but new analysis can be created after out date.</p>
+                    </li>
+                </ul>
+                <h3>Environment Setup</h3>
+                <ul>
+                    <li>
+                        <p>Progress made toward future connection to Fire Modeling Service Framework Version 2.</p>
+                    </li>
+                    <li>
+                        <p>Addressed configuration issues relating to dependencies.</p>
+                    </li>
+                </ul>
+                <h3>Field Level CMS Integration</h3>
+                <ul>
+                    <li>
+                        <p>Added field level user Help on "GAE Staff Report" page.</p>
+                    </li>
+                    <li>
+                        <p>Added field level user Help on the "My Home Page."</p>
+                    </li>
+                </ul>
+                <h3>Incident Services</h3>
+                <ul>
+                    <li>
+                        <p>Changes to the analysis status and assigned analyst name are saved in the FSPro results layers.</p>
+                    </li>
+                </ul>
+                <h3>Landscape Rules</h3>
+                <ul>
+                    <li>
+                        <p>Ensured that a user is able to multiply Landscape Edit Rules for Canopy Bulk Density.</p>
+                    </li>
+                </ul>
+                <h3>Legacy Data</h3>
+                <ul>
+                    <li>
+                        <p>Verified the integrity of files transferred from Classic WFDSS to storage location for later use in NextGen WFDSS.</p>
+                    </li>
+                </ul>
+                <h3>Map Layers</h3>
+                <ul>
+                    <li>
+                        <p>Updated to the latest service for Fireguard Points and Polygons.</p>
+                    </li>
+                    <li>
+                        <p>Updated the service URL and the name for USFS Grazing Allotments.</p>
+                    </li>
+                    <li>
+                        <p>Updated the service URL for USFS Aquatic Retardant Avoidance.</p>
+                    </li>
+                </ul>
+                <h3>PDF Generator</h3>
+                <ul>
+                    <li>
+                        <p>Enabled the HTML tags in the decision PDF's connected to the Spatial Fire Planning Language Entries.</p>
+                    </li>
+                </ul>
+                <h3>Technical Debt Clean Up</h3>
+                <ul>
+                    <li>
+                        <p>IRWIN Observer link in the Support Dashboard tab is now configurable per the environment the application is connected to.</p>
+                    </li>
+                </ul>
+                <h3>UI Basics</h3>
+                <ul>
+                    <li>
+                        <p>Created documentation for WFDSS features to warn users about unsaved changes when they try to navigate away without saving.</p>
+                    </li>
+                    <li>
+                        <p>Users receive a warning message if they try to navigate away from a page with unsaved changes/edits.</p>
+                    </li>
+                </ul>
+                <h3>User Roles and Access</h3>
+                <ul>
+                    <li>
+                        <p>Ensured that as an editor, a non-collaborator is not able to edit in the Organization &amp; Complexity tab.</p>
+                    </li>
+                    <li>
+                        <p>Ensured that as an editor, a non-collaborator is not able to edit in the Strategy Tab.</p>
+                    </li>
+                </ul>
+            </MadCap:dropDownBody>
+        </MadCap:dropDown>
+        <MadCap:dropDown>
+            <MadCap:dropDownHead>
+                <MadCap:dropDownHotspot>WFDSS&#160;v1.0.1.6 Release Notes (05/30/2025)</MadCap:dropDownHotspot>
+            </MadCap:dropDownHead>
+            <MadCap:dropDownBody>
+                <h2>Fixes</h2>
+                <h3>Environmental Setup</h3>
+                <ul>
+                    <li>
+                        <p>Updated the connection for Landfire data to the Landfire Product Service Version 2. </p>
+                    </li>
+                </ul>
+                <h3>Landscape Rules</h3>
+                <ul>
+                    <li>
+                        <p>The "Clear Value" option was removed from the Modifier in Landscape Edit Rules for fire modeling.</p>
+                    </li>
+                </ul>
+            </MadCap:dropDownBody>
+        </MadCap:dropDown>
+        <MadCap:dropDown>
+            <MadCap:dropDownHead>
+                <MadCap:dropDownHotspot>WFDSS v1.0.1 Release Notes (05/15/2025)</MadCap:dropDownHotspot>
+            </MadCap:dropDownHead>
+            <MadCap:dropDownBody>
+                <h2>Fixes</h2>
+                <h3>508 Compliance &amp; UI Standards</h3>
+                <ul>
+                    <li>
+                        <p>Fixed an issue causing button labels on the User Search Menu to be cutoff at certain screen resolutions.</p>
+                    </li>
+                </ul>
+                <h3>Analysis</h3>
+                <ul>
+                    <li>
+                        <p>Fixed a bug in which the status of an analysis could be saved without the required fields completed.</p>
+                    </li>
+                    <li>
+                        <p>Updated the Data Source options on Landscape Extent; they are listed as most recent first for full refresh versions, followed by REMAP, and then MOD-FIS layers.</p>
+                    </li>
+                    <li>
+                        <p>Fixed an issue causing Incident Collaborators to receive a red error message and prevents them from viewing the Analysis summary.</p>
+                    </li>
+                    <li>
+                        <p>Fixed an issue that prevented the downloading of some FSPro outputs if only partial results are available; users can now download the partial results.</p>
+                    </li>
+                    <li>
+                        <p>Fixed an issue preventing Landscapes from creating if they included an edit with a mask.</p>
+                    </li>
+                    <li>
+                        <p>Fixed an issue preventing weather to save for FSPro in Production.</p>
+                    </li>
+                </ul>
+                <h3>Chart and Image Integration</h3>
+                <ul>
+                    <li>
+                        <p>Addressed lower environment issue relating to graphs not displaying in correct location in Relative Risk.</p>
+                    </li>
+                    <li>
+                        <p>Fixed an issue to prevent the Fire Area/Collaborators from section from being available if the user had not initiated a decision on a new incident OR clicked on the decision button on an incident that has an decision started already. Fixed an issue preventing the Pie Charts in the Fire Area from displaying until the Spatial Inventory was generated.</p>
+                    </li>
+                </ul>
+                <h3>Cleanup</h3>
+                <ul>
+                    <li>
+                        <p>Old URL for homepage updated in Production.</p>
+                    </li>
+                    <li>
+                        <p>The User List sorting was updated to enforce alphabetical order regardless of capitalization of names.</p>
+                    </li>
+                </ul>
+                <h3>Decision Approval/Assessment</h3>
+                <ul>
+                    <li>
+                        <p>Fixed an issue that retrieved excessive and unnecessary data when users navigated to incidents.</p>
+                    </li>
+                    <li>
+                        <p>Fixed a bug relating to Decision Approver Actions; Decision Approver fields can only be saved by Approvers if they are denoted as Approver(s) in "Incident Collaborators" section or if they have GAE or Support Roles.</p>
+                    </li>
+                </ul>
+                <h3>Environment Setup</h3>
+                <ul>
+                    <li>
+                        <p>Fixed the build process for resource proxy, establishing reliable and consistent method for creating and deploying proxy servers that access and distribute resources.</p>
+                    </li>
+                </ul>
+                <h3>IRWIN Writing</h3>
+                <ul>
+                    <li>
+                        <p>Fixed a bug in which an uploaded incident perimeter did not correctly write to the IRWIN system for calculated acres.</p>
+                    </li>
+                </ul>
+                <h3>Map Basics</h3>
+                <ul>
+                    <li>
+                        <p>Fixed an issue preventing multi-part point shapes from uploading.</p>
+                    </li>
+                    <li>
+                        <p>Fixed an issue causing uploaded zip files to fail if the file extension was capitalized.</p>
+                    </li>
+                    <li>
+                        <p>Fixed an issue causing shapefiles that contained "M" and "Z" values to fail.</p>
+                    </li>
+                    <li>
+                        <p>Fixed an issue that allowed new incident points as well as drawn and uploaded perimeters to have a currency date in the future; these shapes cannot have future dates.</p>
+                    </li>
+                </ul>
+                <h3>Map Performance</h3>
+                <ul>
+                    <li>
+                        <p>Fixed an issue preventing Landscape Images from displaying at zoom levels of 1:577,791 and more.</p>
+                    </li>
+                    <li>
+                        <p>Fixed an issue in which the Current Planning area did not display on the map when using the Print Map feature.</p>
+                    </li>
+                </ul>
+                <h3>PDF Generator</h3>
+                <ul>
+                    <li>
+                        <p>Fixed an issue that prevented the Decision PDF from being accessible if the name of the incident had a "/" in the name.</p>
+                    </li>
+                    <li>
+                        <p>Fixed an issue that was preventing proper formatting on the Estimated Cost in the Decision PDF.</p>
+                    </li>
+                </ul>
+                <h3>Strategic Course of Action</h3>
+                <ul>
+                    <li>
+                        <p>Fixed an issue preventing users from uploading User Defined Strategic Course of Action shapes.</p>
+                    </li>
+                </ul>
+                <h3>UI Basics</h3>
+                <ul>
+                    <li>
+                        <p>Fixed an issue preventing the My Incident Watchlist from reflecting the most current Lead Collab/Point of Contact.</p>
+                    </li>
+                    <li>
+                        <p>Addressed lower environment issue relating to editing the collaborator list.</p>
+                    </li>
+                    <li>
+                        <p>Fixed an issue in Relative Risk that allowed users to edit text boxes when Ready for Publication was already toggled on.</p>
+                    </li>
+                </ul>
+                <h2>Features/Improvements</h2>
+                <h3>508 Compliance &amp; UI Standards</h3>
+                <ul>
+                    <li>
+                        <p>Tested Relative Risk section for 508 compliance, adjustments for conformity will be addressed in future releases.</p>
+                    </li>
+                    <li>
+                        <p>Improved 508 compliance with sections in the Relative Risk including screen reader features.</p>
+                    </li>
+                    <li>
+                        <p>Improved 508 Compliance for screen readers for some buttons and toggles.</p>
+                    </li>
+                </ul>
+                <h3>Analysis</h3>
+                <ul>
+                    <li>
+                        <p>Ensured user receives clear message on screen to indicate when weather data is in the process of saving and when weather data is saved.</p>
+                    </li>
+                    <li>
+                        <p>Ensured the historical daily ERC values in the FSPro Input file are ordered chronologically to support proper model function.</p>
+                    </li>
+                    <li>
+                        <p>Removed the current (incomplete) year from the historic Energy Release Component (ERC) calculations for ERC Classes in FSPro.</p>
+                    </li>
+                    <li>
+                        <p>Improved the data call to the Fire Environment Mapping System (FEMS) for Energy Release Component (ERC) data.</p>
+                    </li>
+                </ul>
+                <h3>Chart and Impact Integration</h3>
+                <ul>
+                    <li>
+                        <p>Updated the title of the pie chart for the Suppression Difficulty Index to reflect is it for the 97th percentile.</p>
+                    </li>
+                </ul>
+                <h3>Cleanup</h3>
+                <ul>
+                    <li>
+                        <p>Ensured the Approver Checkbox selection is retained when Saved on the User Profile.</p>
+                    </li>
+                    <li>
+                        <p>In the Weather section of the Fire Area replaced "Weather details go here" with  "This Area Under Development" to improve user understanding.</p>
+                    </li>
+                    <li>
+                        <p>Re-ordered the Data Source options from the Landfire Product Service to ensure the latest Non- ModFIS layer is the default and presents in most recent to least recent order. Landfire 2014 was removed as an option.</p>
+                    </li>
+                    <li>
+                        <p>Changed verbiage in User Preferences and Profiles to improve user understanding.</p>
+                    </li>
+                    <li>
+                        <p>Improved Incident Details section: corrected wording, formats, selections, and removing placeholder text.</p>
+                    </li>
+                    <li>
+                        <p>Removed excess tabs from User Profile section and added placeholder text in the User Notification section.</p>
+                    </li>
+                    <li>
+                        <p>On the My Home tab, removed My Activity Section; In the My Active Incidents section, improved character spacing, column names, column order.</p>
+                    </li>
+                </ul>
+                <h3>Decision Approval Assessment</h3>
+                <ul>
+                    <li>
+                        <p>The Relative Risk Assessment section is now Read Only after an incident has an out date.</p>
+                    </li>
+                    <li>
+                        <p>Adjusted the Decision Approval &amp; Assessment Accordion to enforce proper access and use based on user role and “Ready for Approval” button is selected.</p>
+                    </li>
+                    <li>
+                        <p>The Cost Estimation Narrative now provides a Rich Text Editor and is a required field.</p>
+                    </li>
+                </ul>
+                <h3>Environment Setup</h3>
+                <ul>
+                    <li>
+                        <p>Fixed/updated memory allocation for node build.</p>
+                    </li>
+                    <li>
+                        <p>Updated the ArcGIS Server URL for Analysis in all environments.</p>
+                    </li>
+                </ul>
+                <h3>Legacy Data</h3>
+                <ul>
+                    <li>
+                        <p>Built the User Interface for future Legacy Data searching. Note this is the Interface only, the functionality is forthcoming.</p>
+                    </li>
+                </ul>
+                <h3>Map Basics</h3>
+                <ul>
+                    <li>
+                        <p>Added validation to the dates for Perimeters and New Incidents to ensure backend connections to services aren't broken.</p>
+                    </li>
+                    <li>
+                        <p>Improved error reporting when shape uploads fail.</p>
+                    </li>
+                </ul>
+                <h3>Map Layers</h3>
+                <ul>
+                    <li>
+                        <p>Updated the Strategy option for "Confine/Contain" to "Confine."</p>
+                    </li>
+                    <li>
+                        <p>Fixed broken URL link for NWS spot weather forecasts.</p>
+                    </li>
+                    <li>
+                        <p>Updated Spatial Fire Planning Layer names to reflect new names/conventions.</p>
+                    </li>
+                </ul>
+                <h3>PDF Generator</h3>
+                <ul>
+                    <li>
+                        <p>PDF Decision links contain the full incident name.</p>
+                    </li>
+                    <li>
+                        <p>The decision PDF supports the Rich Text Editor in the Cost section.</p>
+                    </li>
+                </ul>
+                <h3>Strategic Course of Action</h3>
+                <ul>
+                    <li>
+                        <p>Changed the verbiage in the Strategic Course of Action to be more intuitive.</p>
+                    </li>
+                </ul>
+                <h3>UI Basics</h3>
+                <ul>
+                    <li>
+                        <p>Created deployment guide to document production build and deploy for EDU, OAT and PRD environments.</p>
+                    </li>
+                    <li>
+                        <p>Improvements were made to the Editor/Collaborator feature including incidents with decisions reflecting the correct collaborators and POC and ability to edit them.</p>
+                    </li>
+                    <li>
+                        <p>Removed the button for bulleted lists from text editor menu in decision content as it breaks the publishing of the decision PDF.</p>
+                    </li>
+                    <li>
+                        <p>Added a cancel button to a pop-up in case a user accidentally un-toggles "Ready For Publication”.</p>
+                    </li>
+                    <li>
+                        <p>Updated the Banner color for each environment; this aids users to differentiate the environments. Production is Charcoal, Education is Light Green, UAT is Black, QA is Dark Green, Dev is Purple.</p>
+                    </li>
+                </ul>
+                <h3>User Roles</h3>
+                <ul>
+                    <li>
+                        <p>Updated to prevent non-collaborator Editors from being able to edit the Relative Risk Assessment.</p>
+                    </li>
+                    <li>
+                        <p>Updated to prevent non collaborator Editors from being able to edit information on the Incident Info tab.</p>
+                    </li>
+                </ul>
+            </MadCap:dropDownBody>
+        </MadCap:dropDown>
+        <MadCap:dropDown>
+            <MadCap:dropDownHead>
+                <MadCap:dropDownHotspot>WFDSS v1.0 Release Notes (03/26/2025)</MadCap:dropDownHotspot>
+            </MadCap:dropDownHead>
+            <MadCap:dropDownBody>
+                <p>The WFDSS NextGen version 1.0 application has been released and includes minimum viable product for searching for an incident, starting a decision, creating an FSPro Analysis, entering decision information and creating a decision document.&#160;&#160;The major feature areas included in this release are as follows:</p>
+                <ul>
+                    <li>FamAuth roles and Authentication login integration</li>
+                    <li>My Home</li>
+                    <li>Support Dashboard</li>
+                    <li>User Support</li>
+                    <li>User Profile</li>
+                    <li>User Search</li>
+                    <li>Incident Browsing</li>
+                    <li>Incident Info</li>
+                    <li>Incident Decision</li>
+                    <li>Interactive map with outside map layers</li>
+                    <li>WFDSS Initiated Incident Points</li>
+                    <li>Map Tools</li>
+                    <li>Map Layer List</li>
+                    <li>Print Map</li>
+                    <li>Planning Area</li>
+                    <li>Ignition Shapes</li>
+                    <li>Mask Shapes</li>
+                    <li>Shape Downloads</li>
+                    <li>Shapefile Upload Tool</li>
+                    <li>Spatial Inventory</li>
+                    <li>Landscape Extent</li>
+                    <li>Fire Perimeter</li>
+                    <li>Barrier Shapes</li>
+                    <li>Incident and Analysis shapes saved to NIFC</li>
+                    <li>Ck 5 Rich Text Editor</li>
+                    <li>Analysis Summary</li>
+                    <li>Create/Request FSPRO Analysis</li>
+                    <li>LANDFIRE landscape submission</li>
+                    <li>Landscape rules</li>
+                    <li>FSPRO Results downloads</li>
+                    <li>Analysis Notes</li>
+                    <li>Strategic Course of Action</li>
+                    <li>Strategic Assessment</li>
+                    <li>Cost</li>
+                    <li>Relative Risk</li>
+                    <li>Organizational Assessment</li>
+                    <li>Decision Rationale</li>
+                    <li>Publishing Decision</li>
+                </ul>
+            </MadCap:dropDownBody>
+        </MadCap:dropDown>
+    </body>
+</html>

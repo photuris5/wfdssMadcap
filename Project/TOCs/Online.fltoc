@@ -1,0 +1,472 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultToc
+  Version="1">
+  <TocEntry
+    Title="WFDSS Home"
+    Link="/Content/Home.htm" />
+  <TocEntry
+    Title="What's New">
+    <TocEntry
+      Title="[%=System.LinkedTitle%]"
+      Link="/Content/00-General/Whats-New.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+    <TocEntry
+      Title="[%=System.LinkedTitle%]"
+      Link="/Content/00-General/Releases.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+  </TocEntry>
+  <TocEntry
+    Title="WFDSS User Guide">
+    <TocEntry
+      Title="Getting Started" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">
+      <TocEntry
+        Title="[%=System.LinkedTitle%]"
+        Link="/Content/00-General/System-Access.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+      <TocEntry
+        Title="[%=System.LinkedTitle%]"
+        Link="/Content/30-User_Management/System-Preferences.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+      <TocEntry
+        Title="[%=System.LinkedTitle%]"
+        Link="/Content/00-General/Find-GAE.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+      <TocEntry
+        Title="[%=System.LinkedTitle%]"
+        Link="/Content/00-General/Incident-Privileges.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+      <TocEntry
+        Title="[%=System.LinkedTitle%]"
+        Link="/Content/00-General/Connected-Systems.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+      <TocEntry
+        Title="[%=System.LinkedTitle%]"
+        Link="/Content/00-General/Downloading-csv-Lists.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+      <TocEntry
+        Title="[%=System.LinkedTitle%]"
+        Link="/Content/30-User_Management/User-Roles.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+      <TocEntry
+        Title="[%=System.LinkedTitle%]"
+        Link="/Content/00-General/ISAP-Cost-Estimation-Spread-Sheet.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+      <TocEntry
+        Title="[%=System.LinkedTitle%]"
+        Link="/Content/00-General/Master-Contact-List.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+      <TocEntry
+        Title="[%=System.LinkedTitle%]"
+        Link="/Content/00-General/FAQs.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+      <TocEntry
+        Title="My Profile">
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/30-User_Management/GAE.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/30-User_Management/System-Preferences.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/30-User_Management/Notification-Alert-Preferences.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+      </TocEntry>
+    </TocEntry>
+    <TocEntry
+      Title="Incidents">
+      <TocEntry
+        Title="Dashboard Basics">
+        <TocEntry
+          Title="[%=System.LinkedTitle%]" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd"
+          Link="/Content/20-Incidents/Searching-for-an-Incident.htm" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/Watching-Incidents.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd"
+          Link="/Content/20-Incidents/Starting-a-Decision.htm" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/Incident-Dashboard.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd"
+          Link="/Content/20-Incidents/Decision-Stepper.htm" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/Incident-List.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/Incident-Symbology.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/Layer-List.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+      </TocEntry>
+      <TocEntry
+        Title="Incident Information">
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/21-Incident-Information/Incident-Details.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="Collaborators"
+          Link="/Content/20-Incidents/21-Incident-Information/Collaborators.htm" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/21-Incident-Information/Fire-Area.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+      </TocEntry>
+      <TocEntry
+        Title="Analysis">
+        <TocEntry
+          Title="New Analysis">
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/22-Analysis/New-Analysis.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        </TocEntry>
+        <TocEntry
+          Title="Existing Analysis">
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/22-Analysis/Existing-Analysis.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        </TocEntry>
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/Layer-List.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/22-Analysis/Analysis-Notes.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/22-Analysis/FSPro.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/22-Analysis/MTT.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/22-Analysis/FARSITE.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/22-Analysis/FlamMap.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/22-Analysis/Analysis-Status.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/22-Analysis/Analysis-Actions.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+      </TocEntry>
+      <TocEntry
+        Title="Relative Risk">
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/23-Relative Risk/Relative-Risk.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="Time of Season"
+          Link="/Content/20-Incidents/23-Relative Risk/Time-of-Season.htm" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/23-Relative Risk/Seasonal-Severity.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/23-Relative Risk/Barriers-to-Fire-Spread.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/23-Relative Risk/Fuel-Conditions.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/23-Relative Risk/Fire-Behavior.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/23-Relative Risk/Potential-Fire-Growth.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/23-Relative Risk/Infrastructure-Natural-Cultural-Concerns.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/23-Relative Risk/Proximity-and-Threat-to-Fire-Values.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/23-Relative Risk/Social-Economic-Concerns.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/23-Relative Risk/Relative-Risk-Rating.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/23-Relative Risk/Relative-Risk-Rating-Recommendation.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/23-Relative Risk/Ready-for-Publication-Relative-Risk.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry
+          Title="[%=System.LinkedTitle%]"
+          Link="/Content/20-Incidents/23-Relative Risk/Publishing-a-Relative-Risk.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+      </TocEntry>
+      <TocEntry
+        Title="Strategy">
+        <TocEntry
+          Title="Strategic Assessment">
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/24-Strategic-Assessment/Strategic-Assessment.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/24-Strategic-Assessment/Strategic-Assessment-Category.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/24-Strategic-Assessment/Strategic-Assessment-Critical-Value-at-Risk.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/24-Strategic-Assessment/Strategic-Assessment-Included-In-Decision.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/24-Strategic-Assessment/Creating-a-New-Strategic-Assessment.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/24-Strategic-Assessment/Deleting-a-Strategic-Assessment.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/24-Strategic-Assessment/Editing-a-Strategic-Assessment.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/24-Strategic-Assessment/Highlighting-a-Strategic-Assessment.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/24-Strategic-Assessment/Reordering-a-Strategic-Assessment.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        </TocEntry>
+        <TocEntry
+          Title="Strategic Course of Action">
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/25-Strategic-Course-of-Action/Strategic-Course-of-Action.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/25-Strategic-Course-of-Action/Strategic-Course-of-Action-Constraints.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/25-Strategic-Course-of-Action/Strategic-Course-of-Action-Current-Fire-Situation.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/25-Strategic-Course-of-Action/Strategic-Course-of-Action-Desired-Outcome.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/25-Strategic-Course-of-Action/Strategic-Course-of-Action-Feature-Layer-and-Names.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/25-Strategic-Course-of-Action/Strategic-Course-of-Action-Narrative.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/25-Strategic-Course-of-Action/Strategic-Course-of-Action-Strategic-Comparison.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        </TocEntry>
+        <TocEntry
+          Title="Cost">
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/24-Strategic-Assessment/Cost.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/24-Strategic-Assessment/Cost-Estimation-Narrative.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/24-Strategic-Assessment/Estimated-Final-Cost.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        </TocEntry>
+      </TocEntry>
+      <TocEntry
+        Title="Organization and Complexity">
+        <TocEntry
+          Title="Organizational Assessment">
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/26-Organizational Assessment/Organization-Assessment.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="Relative Risk Rating in Organizational Assessment"
+            Link="/Content/20-Incidents/26-Organizational Assessment/Relative-Risk-Rating-in-Organizational-Assessment.htm" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/26-Organizational Assessment/Potential-Fire-Duration.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/26-Organizational Assessment/Incident-Strategies.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/26-Organizational Assessment/Functional-Concerns.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/26-Organizational Assessment/Objective-Concerns.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/26-Organizational Assessment/External-Influences.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/26-Organizational Assessment/Ownership-Concerns.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/26-Organizational Assessment/Organizational-Assessment-Results.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/26-Organizational Assessment/Unit-Recommended-Organization.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/20-Incidents/26-Organizational Assessment/Ready-for-Publication-Organization-Assessment.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        </TocEntry>
+        <TocEntry
+          Title="Incident Complexity">
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/50-MicroContent/55-Incident-Complexity/Type-1-Incident-Complexity.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/50-MicroContent/55-Incident-Complexity/Type-2-Incident-Complexity.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/50-MicroContent/55-Incident-Complexity/Type-3-Incident-Complexity.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/50-MicroContent/55-Incident-Complexity/Type-4-Incident-Complexity.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/50-MicroContent/55-Incident-Complexity/Type-5-Incident-Complexity.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/50-MicroContent/55-Incident-Complexity/Complex-Incident-Complexity-Indicators.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        </TocEntry>
+        <TocEntry
+          Title="Functional Complexity">
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/50-MicroContent/54-Functional-Complexity/Command.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd"
+            StartSection="false" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/50-MicroContent/54-Functional-Complexity/Finance.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/50-MicroContent/54-Functional-Complexity/Logistics.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/50-MicroContent/54-Functional-Complexity/Operations-Air-Operations.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+          <TocEntry
+            Title="[%=System.LinkedTitle%]"
+            Link="/Content/50-MicroContent/54-Functional-Complexity/Planning.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        </TocEntry>
+      </TocEntry>
+      <TocEntry
+        Title="Decision Approval/Assessment">
+        <TocEntry
+          Title="Decsion Rational">
+          <TocEntry
+            Title="Decision Rational"
+            Link="/Content/20-Incidents/27-Decsion-Approval-Assessment/Decision-Rationale.htm"></TocEntry>
+        </TocEntry>
+        <TocEntry
+          Title="Decision Approval and Assessment">
+          <TocEntry
+            Title="Decsion Approval and Assessment"
+            Link="/Content/20-Incidents/27-Decsion-Approval-Assessment/Decision-Approval-Assessment.htm" />
+        </TocEntry>
+      </TocEntry>
+      <TocEntry
+        Title="Tactics (coming soon)">
+        <TocEntry
+          Title="New Entry" />
+      </TocEntry>
+    </TocEntry>
+    <TocEntry
+      Title="Reports">
+      <TocEntry
+        Title="WFDSS Reports"
+        Link="/Content/40-Reports/WFDSS-Reports.htm" />
+      <TocEntry
+        Title="[%=System.LinkedTitle%]"
+        Link="/Content/40-Reports/Legacy-Incident-Data.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+      <TocEntry
+        Title="[%=System.LinkedTitle%]"
+        Link="/Content/40-Reports/Legacy-Analysis-Data.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+    </TocEntry>
+    <TocEntry
+      Title="Map and Data">
+      <TocEntry
+        Title="[%=System.LinkedTitle%]"
+        Link="/Content/20-Incidents/Basemap-Layers.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+      <TocEntry
+        Title="[%=System.LinkedTitle%]"
+        Link="/Content/20-Incidents/Data-Services.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+      <TocEntry
+        Title="Map"
+        Link="/Content/00-General/Map.htm" />
+      <TocEntry
+        Title="[%=System.LinkedTitle%]"
+        Link="/Content/20-Incidents/Map-Widgets.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+      <TocEntry
+        Title="[%=System.LinkedTitle%]"
+        Link="/Content/20-Incidents/Layer-List.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+      <TocEntry
+        Title="[%=System.LinkedTitle%]"
+        Link="/Content/00-General/Right-Hand-Panel.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+      <TocEntry
+        Title="WFDSS-Data"
+        Link="/Content/00-General/WFDSS-Data.htm" />
+    </TocEntry>
+    <TocEntry
+      Title="My Home">
+      <TocEntry
+        Title="My Home"
+        Link="/Content/10-MyHome/My-Home.htm" />
+    </TocEntry>
+    <TocEntry
+      Title="Downloads">
+      <TocEntry
+        Title="ISAP Cost Estimation Spread Sheet"
+        Link="/Content/00-General/ISAP-Cost-Estimation-Spread-Sheet.htm" />
+      <TocEntry
+        Title="Master Contact List"
+        Link="/Content/00-General/Master-Contact-List.htm" />
+      <TocEntry
+        Title="[%=System.LinkedTitle%]"
+        Link="/Content/00-General/WFDSSNG-Offline-Decision-Form.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+    </TocEntry>
+  </TocEntry>
+  <TocEntry
+    Title="[%=System.LinkedTitle%]"
+    Link="/Content/00-General/Known-Issues.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+  <TocEntry
+    Title="[%=System.LinkedTitle%]"
+    Link="/Content/00-General/User-Support.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+  <TocEntry
+    Title="[%=System.LinkedTitle%]"
+    Link="/Content/00-General/FAQs.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+  <TocEntry
+    Title="Forms">
+    <TocEntry
+      Title="WFDSSNG Offline Decision Form"
+      Link="/Content/00-General/WFDSSNG-Offline-Decision-Form.htm" />
+  </TocEntry>
+  <TocEntry
+    Title="WFDSS Development">
+    <TocEntry
+      Title="[%=System.LinkedTitle%]"
+      Link="/Content/00-General/Development/WFDSS-NG-User-Groups.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+    <TocEntry
+      Title="[%=System.LinkedTitle%]"
+      Link="/Content/00-General/Development/User-Feedback.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+    <TocEntry
+      Title="Developer Resources"
+      Link="/Content/00-General/Development/Developer-Resources.htm"></TocEntry>
+    <TocEntry
+      Title="Development Process"
+      Link="/Content/00-General/Development/Development-Process.htm"></TocEntry>
+    <TocEntry
+      Title="Development Team"
+      Link="/Content/00-General/Development/Development-Team.htm"></TocEntry>
+    <TocEntry
+      Title="Stakeholders and Partners"
+      Link="/Content/00-General/Development/Stakeholders-and-Partners.htm"></TocEntry>
+    <TocEntry
+      Title="Releases"
+      Link="/Content/00-General/Releases.htm" />
+  </TocEntry>
+  <TocEntry
+    Title="GAE Resources">
+    <TocEntry
+      Title="Geographic-Area-Editor-Reference-Guide"
+      Link="/Content/60-GAE_Resources/Geographic-Area-Editor-Reference-Guide.htm" />
+    <TocEntry
+      Title="[%=System.LinkedTitle%]"
+      Link="/Content/60-GAE_Resources/What is a Geographic Area Editor.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+    <TocEntry
+      Title="[%=System.LinkedTitle%]"
+      Link="/Content/60-GAE_Resources/Managing-Documentation-For-Incidents.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+  </TocEntry>
+  <TocEntry
+    Title="Spatial Fire Planning">
+    <TocEntry
+      Title="[%=System.LinkedTitle%]"
+      Link="/Content/70-SFPS/Spatial-Fire-Planning-Service.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+    <TocEntry
+      Title="[%=System.LinkedTitle%]"
+      Link="/Content/00-General/What-is-Spatial-Fire-Planning.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+  </TocEntry>
+</CatapultToc>

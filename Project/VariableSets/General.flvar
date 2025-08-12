@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultVariableSet>
+  <Variable
+    Comment=""
+    Name="CompanyName"
+    EvaluatedDefinition="USDA Forest Service">USDA Forest Service</Variable>
+  <Variable
+    Comment=""
+    Name="PhoneNumber"
+    EvaluatedDefinition="866 224 7677">866 224 7677</Variable>
+  <Variable
+    Name="IIAHelpDesk"
+    Comment=""
+    EvaluatedDefinition="https://iiahelpdesk.nwcg.gov/">https://iiahelpdesk.nwcg.gov/</Variable>
+  <Variable
+    Name="UserGuideTitle"
+    Comment=""
+    OriginalName="PDFGuideTitle"
+    EvaluatedDefinition="WFDSS Help Center">WFDSS Help Center</Variable>
+  <Variable
+    Name="VersionNumber"
+    OriginalName="VersionNumberDot"
+    EvaluatedDefinition="2.0">2.0</Variable>
+  <Variable
+    Name="Year"
+    Comment=""
+    Type="DateTime"
+    LastUpdated="2016-02-16T22:11:15.8176589-08:00"
+    EvaluatedDefinition="yyyy">yyyy</Variable>
+  <Variable
+    Name="CityStateZip"
+    Comment=""
+    EvaluatedDefinition="Lakewood, CO">Lakewood, CO</Variable>
+  <Variable
+    Name="LastSavedDate"
+    Comment=""
+    Type="DateTimeFileSaved"
+    LastUpdated="2025-04-29T16:04:05.8845294-07:00"
+    EvaluatedDefinition="MMMM dd, yyyy">MMMM dd, yyyy</Variable>
+</CatapultVariableSet>

@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">
+    <head>
+    </head>
+    <body>
+        <MadCap:bodyProxy />
+        <p MadCap:conditions="General.Online" style="text-align: center;color: #ffffff;"><a href="https://bugcrowd.com/owf-vdp" target="_blank">Vulnerability Disclosure Policy <i class="fa fa-external-link" aria-hidden="true"></i></a>
+        </p>
+        <div class="home-footer">
+            <table style="width: 100%;">
+                <col style="width: 520px;" />
+                <col />
+                <tbody>
+                    <tr>
+                        <td>
+                            <p class="footer"><MadCap:variable name="General.IIAHelpDesk" />
+                            </p>
+                            <p class="footer"><MadCap:variable name="General.PhoneNumber" />
+                            </p>
+                            <p class="footer"><MadCap:variable name="General.CompanyName" />
+                            </p>
+                        </td>
+                        <td style="text-align: right;">
+                            <img src="../Images/wfmrda-logo-spelled.png" style="width: 400px;height: auto;" />
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </body>
+</html>

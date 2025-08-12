@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultVariableSet>
+  <Variable
+    Comment=""
+    Name="wfdssLong"
+    EvaluatedDefinition="Wildland Fire Decision Support System">Wildland Fire Decision Support System</Variable>
+  <Variable
+    Comment=""
+    Name="wfdssShort"
+    EvaluatedDefinition="WFDSS">WFDSS</Variable>
+  <Variable
+    Name="iftdssLong"
+    Comment=""
+    EvaluatedDefinition="Interagency Fuels Treatment Decision Support System">Interagency Fuels Treatment Decision Support System</Variable>
+  <Variable
+    Name="iftdssShort"
+    Comment=""
+    EvaluatedDefinition="IFTDSS">IFTDSS</Variable>
+  <Variable
+    Name="fmsfShort"
+    Comment=""
+    EvaluatedDefinition="FMSF">FMSF</Variable>
+  <Variable
+    Name="fmsfLong"
+    Comment=""
+    EvaluatedDefinition="Fire Modeling Services Framework">Fire Modeling Services Framework</Variable>
+  <Variable
+    Name="LANDFIRE"
+    Comment=""
+    EvaluatedDefinition="LANDFIRE">LANDFIRE</Variable>
+  <Variable
+    Name="Agency Administrator"
+    Comment=""
+    EvaluatedDefinition="Agency Administrator (Line Officer)">Agency Administrator (Line Officer)</Variable>
+  <Variable
+    Name="FlamMap"
+    Comment=""
+    EvaluatedDefinition="FlamMap 6 (Basic)">FlamMap 6 (Basic)</Variable>
+  <Variable
+    Name="MTT"
+    Comment=""
+    EvaluatedDefinition="MTT (Short Term)">MTT (Short Term)</Variable>
+  <Variable
+    Name="FARSITE"
+    Comment=""
+    EvaluatedDefinition="FARSITE (Near Term)">FARSITE (Near Term)</Variable>
+  <Variable
+    Name="Line Officer"
+    Comment=""
+    EvaluatedDefinition="Agency Administrator (Line Officer)">Agency Administrator (Line Officer)</Variable>
+  <Variable
+    Name="GAE"
+    Comment=""
+    EvaluatedDefinition="Geographic Area Editor (GAE)">Geographic Area Editor (GAE)</Variable>
+  <Variable
+    Name="GA"
+    Comment=""
+    EvaluatedDefinition="Geographic Area (GA)">Geographic Area (GA)</Variable>
+</CatapultVariableSet>

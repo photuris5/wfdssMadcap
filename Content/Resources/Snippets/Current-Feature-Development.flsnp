@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">
+    <head>
+    </head>
+    <body>
+        <p>As of November 2024 current development features are:</p>
+        <ul>
+            <li>
+                <p>Decision Approval</p>
+            </li>
+            <li>
+                <p>Decision Publication</p>
+            </li>
+            <li>
+                <p>IRWIN Data Exchange</p>
+            </li>
+            <li>
+                <p>Landscape Editing</p>
+            </li>
+            <li>
+                <p>Strategic Course of Action</p>
+            </li>
+            <li>
+                <p>Incident Data Services</p>
+            </li>
+        </ul>
+    </body>
+</html>

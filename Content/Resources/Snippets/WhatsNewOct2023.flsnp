@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">
+    <head>
+    </head>
+    <body>
+        <h3>NextGen Development, User Testing and Feedback</h3>
+        <p><i style="font-size: 10pt;">October 2023</i>
+        </p>
+        <p>The NextGen team is happy to announce that the effort to update WFDSS has moved another step forward!</p>
+        <p>The new user interface as well as the underlying system architecture is ready for limited user testing.&#160; At this time, only those users that have GAE roles in WFDSS Classic will be granted roles and invited to get a first look at the new environment. Because these users will be the ones tasked with approving accounts for others, it made sense to get them into the system first so that we could work any bugs out of the account approval process.</p>
+        <div class="warning">
+            <p MadCap:autonum="&lt;b&gt;WARNING: &lt;/b&gt;">This is a development environment with changes/updates occurring daily.&#160; Not all functionality is available at this time and many of the issues you may encounter are known and in process.&#160; Thank you in advance for your patience as we work out the kinks.&#160;</p>
+        </div>
+        <h3>We want to hear from you.</h3>
+        <ul>
+            <li>
+                <p>Submit feedback related to appearance and functionality at <a href="https://forms.office.com/Pages/ResponsePage.aspx?id=5zZb7e4BvE6GfuA8-g1Gl4_EsH1Ow3FLoZYTY2sqetVUMUdDUldCSFZPVlhRNDVQUjVVTFQ0MTlCUi4u" target="_blank" title="WFDSS NextGen Feedback" alt="WFDSS NextGen Feedback">WFDSS&#160;NextGen Feedback</a>.</p>
+            </li>
+            <li>
+                <p><b>Before submitting your feedback</b>, please double check your issue hasn't already been captured in the <a href="https://firenet365.sharepoint.com/:x:/s/Next_Gen_WFDSS/EU6PZqrUArECWB9YcETlF3ABoPCCV47_cbRVTRpq8DKnaA?rtime=wuCkgf6q20g" target="_blank" title="Feedback Inventory" alt="Feedback Inventory">Feedback Inventory</a>, which will be updated periodically.</p>
+            </li>
+            <li>
+                <p>Presentations and user feedback from previous User Group sessions are available at <a href="https://wfmrda.nwcg.gov/news/next-generation-wfdss" target="_blank">NextGen WFDSS</a>. </p>
+            </li>
+        </ul>
+        <p>When we are able to open the application to all users for testing, we will solicit users across the existing WFDSS Classic user community.</p>
+        <p>We look forward to hearing your feedback!</p>
+    </body>
+</html>

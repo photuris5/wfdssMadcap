@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">
+    <head>
+    </head>
+    <body>
+        <h3>NextGen Development, User Testing and Feedback</h3>
+        <p><i style="font-size: 10pt;">October 2024</i>
+        </p>
+        <p>WFDSS NextGen development is entering it's final stages ahead of becoming th system of record. The next 6 months will be exciting as WFMRDA will be engaging in robust testing, supporting training and course content development, as well as inviting users to participate in application testing and provide feedback, all in preparation of the full transition to WFDSS NextGen.</p>
+        <p>The current operational version of WFDSS will be maintained in its current state of Operations and Maintenance (O&amp;M) with no Development Modernization or Enhancements (DME) taking place. Patching and necessary technical upgrades and changes necessary to comply with CIO policy and hosting environment requirements will continue until the Next Generation WFDSS is ready for production use.</p>
+        <p>A reminder WFDSS NextGen is available for user testing in the "User Acceptance Testing (UAT" environment.&#160; All users that have requested accounts have been granted access for UAT. Also of note is that you can't mess anything up by utilizing WFDSS UAT so test away.</p>
+        <div class="warning">
+            <p MadCap:autonum="&lt;b&gt;WARNING: &lt;/b&gt;">This is a development environment with changes/updates occurring daily.&#160; Not all functionality is available at this time and many of the issues you may encounter are known and in process.&#160; Thank you in advance for your patience as we work out the kinks.&#160;</p>
+        </div>
+        <h4>We want to hear from you.</h4>
+        <ul>
+            <li>
+                <p><a href="https://forms.office.com/Pages/ResponsePage.aspx?id=5zZb7e4BvE6GfuA8-g1Gl4_EsH1Ow3FLoZYTY2sqetVUMUdDUldCSFZPVlhRNDVQUjVVTFQ0MTlCUi4u" alt="Submit feedback" title="Submit feedback">Submit feedback</a> related to appearance and functionality at <a href="https://forms.office.com/Pages/ResponsePage.aspx?id=5zZb7e4BvE6GfuA8-g1Gl4_EsH1Ow3FLoZYTY2sqetVUMUdDUldCSFZPVlhRNDVQUjVVTFQ0MTlCUi4u" target="_blank">WFDSS&#160;NextGen Feedback</a>.</p>
+            </li>
+            <li>
+                <p><b>Before submitting your feedback</b>, please double check your issue hasn't already been captured in the <a href="https://firenet365.sharepoint.com/:x:/s/Next_Gen_WFDSS/EU6PZqrUArECWB9YcETlF3ABoPCCV47_cbRVTRpq8DKnaA?rtime=wuCkgf6q20g" target="_blank"><a href="https://firenet365.sharepoint.com/:x:/s/Next_Gen_WFDSS/EU6PZqrUArECWB9YcETlF3ABoPCCV47_cbRVTRpq8DKnaA?e=3QtgYd" alt="Feedback Inventory" title="Feedback Inventory" style="text-decoration: none; font-weight: normal;">Feedback Inventory</a></a>, which will be updated periodically.</p>
+            </li>
+        </ul>
+        <p>We look forward to hearing your feedback!</p>
+        <h4>Interested in Participating in <a href="../../../../../../../../Content/00-General/Development/WFDSS-NG-User-Groups.htm" alt="User Groups" title="User Groups">User Groups</a>?</h4>
+        <ul>
+            <li>
+                <p>Submit feedback related to appearance and functionality in a facilitated user feedback session.</p>
+            </li>
+            <li>
+                <p>Presentations and user feedback from previous User Group sessions are available in the <a href="../../../../../../../../Content/00-General/Development/User-Feedback.htm" alt="User Feedback" title="User Feedback">User Feedback</a> Topic.</p>
+            </li>
+            <li>
+                <p><a href="https://forms.office.com/g/waDd9nL02G" title="Sign up" alt="Sign up">Sign up</a> if you would like to be included in User Group mailings.</p>
+            </li>
+        </ul>
+    </body>
+</html>

@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">
+    <head>
+    </head>
+    <body>
+        <h3><span>WFDSS NextGen 2025 Release Update</span>
+        </h3>
+        <p><i style="font-size: 10pt;">January 2025</i>
+        </p>
+        <p>WFDSS NextGen development is in the final stage ahead of becoming the system of record. The next 3 months will be exciting as we wrap up feature development for the first release (1.0). Over the next 3 months and WFMRDA will be engaging in robust testing, supporting training and course content development, as well as inviting users to participate in application testing and provide feedback, all in preparation of the full transition to WFDSS NextGen on March 26th.</p>
+        <p>The current operational version of WFDSS will be maintained in its current state of Operations and Maintenance (O&amp;M) with no Development Modernization or Enhancements (DME) taking place. Patching and necessary technical upgrades and changes necessary to comply with CIO policy and hosting environment requirements will continue until the Next Generation WFDSS is ready for production use and to prepare for its archiving.</p>
+        <p>A reminder WFDSS NextGen is available for user testing in the "User Acceptance Testing (UAT" environment.&#160; All users that have requested accounts have been granted access for UAT with roles that match their role in WFDSS Classic. Please note that you can't mess anything up by utilizing WFDSS UAT so test away. </p>
+        <p>We are working hard to get the Training environment stable and available for users as quickly as possible. As soon as Training (EDU) is available, we will be notifying users and granting system access. </p>
+        <div>
+            <p><span><span><b>WARNING:&#160;</b></span></span>This is a development environment with changes/updates occurring daily.&#160; Not all functionality is available at this time and many of the issues you may encounter are known and in process.&#160; Thank you in advance for your patience as we work out the kinks.&#160;</p>
+        </div>
+        <h4>We want to hear from you.</h4>
+        <ul>
+            <li>
+                <p><a href="https://forms.office.com/Pages/ResponsePage.aspx?id=5zZb7e4BvE6GfuA8-g1Gl4_EsH1Ow3FLoZYTY2sqetVUMUdDUldCSFZPVlhRNDVQUjVVTFQ0MTlCUi4u" alt="Submit feedback">Submit feedback</a> related to appearance and functionality at <a href="https://forms.office.com/Pages/ResponsePage.aspx?id=5zZb7e4BvE6GfuA8-g1Gl4_EsH1Ow3FLoZYTY2sqetVUMUdDUldCSFZPVlhRNDVQUjVVTFQ0MTlCUi4u" target="_blank">WFDSS&#160;NextGen Feedback</a>.</p>
+            </li>
+            <li>
+                <p><b>Before submitting your feedback</b>, please double check your issue hasn't already been captured in the <a href="https://firenet365.sharepoint.com/:x:/s/Next_Gen_WFDSS/EU6PZqrUArECWB9YcETlF3ABoPCCV47_cbRVTRpq8DKnaA?e=3QtgYd" alt="Feedback Inventory">Feedback Inventory</a>, which will be updated periodically.</p>
+            </li>
+        </ul>
+        <p>We look forward to hearing your feedback!</p>
+        <h4>Interested in Participating in <a href="https://doifirefighterlawenforcementtm.mcoutput.com/Content/00-General/Development/WFDSS-NG-User-Groups.htm" alt="User Groups">User Groups</a>?</h4>
+        <ul>
+            <li>
+                <p>Submit feedback related to appearance and functionality in a facilitated user feedback session.</p>
+            </li>
+            <li>
+                <p>Presentations and user feedback from previous User Group sessions are available in the <a href="https://doifirefighterlawenforcementtm.mcoutput.com/Content/00-General/Development/User-Feedback.htm" alt="User Feedback">User Feedback</a> Topic.</p>
+            </li>
+            <li>
+                <p><a href="https://forms.office.com/g/waDd9nL02G" alt="Sign up">Sign up</a> if you would like to be included in User Group mailings.</p>
+            </li>
+        </ul>
+        <p>&#160;</p>
+    </body>
+</html>

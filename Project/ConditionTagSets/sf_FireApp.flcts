@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultConditionTagSet>
+  <ConditionTag
+    BackgroundColor="#00bfff"
+    Name="WFDSS"
+    Comment="" />
+  <ConditionTag
+    BackgroundColor="#00ff00"
+    Name="IFTDSS"
+    Comment="" />
+</CatapultConditionTagSet>

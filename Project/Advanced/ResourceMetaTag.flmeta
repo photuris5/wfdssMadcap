@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultMetaTagSet Comment="Meta Tag Set" name="Resource Meta Tags">
+    <meta name="description" content="" type="Text" desc="Description meta tag" />
+    <meta name="Video Resources" content="" type="Enum" enum="Incidents,Analysis" />
+    <meta name="Other Resources" content="" type="Enum" enum="Incidents,Analysis" />
+</CatapultMetaTagSet>

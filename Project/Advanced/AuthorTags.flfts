@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultFileTagSet
+  Type="Author"
+  Comment="My set of author tags">
+  <FileTag
+    Name="Sam Amato"
+    Comment="" />
+  <FileTag
+    Name="Rick Mowery"
+    Comment="" />
+  <FileTag
+    Name="Sarah Synowiec"
+    Comment="" />
+  <FileTag
+    Name="Josh Hyde"
+    Comment="" />
+  <FileTag
+    Name="Gina Wilson"
+    Comment="" />
+</CatapultFileTagSet>

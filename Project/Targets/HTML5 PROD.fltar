@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultTarget
+  Version="2"
+  Comment="MadCap HTML5 Target"
+  Type="WebHelp2"
+  Destinations=""
+  GlossaryTermConversion="marked"
+  MasterPage="/Content/Resources/TemplatePages/Other-Topics.flmsp"
+  DefaultUrl="/Content/Home.htm"
+  ConditionTagExpression="include[Default.ScreenOnly or sf_FireApp.WFDSS], exclude[&quot;Default.ADMIN ONLY&quot; or Default.Mobile or &quot;Default.Needs Additional Edits&quot; or Default.PrintOnly or &quot;Default.QA ONLY&quot; or Default.Tablet or Default.Web or sf_FireApp.IFTDSS]"
+  ShowMadCapBacklink="false"
+  MasterToc="/Project/TOCs/Online.fltoc"
+  GetLatestBeforeCompile="false"
+  Skin="/Project/Skins/Side-Navigation.flskn"
+  TopNavTocPath="false"
+  MoveOutputContentToRoot="false"
+  AliasFile="/Project/Advanced/wfdssAliasCSH.flali"
+  UseDeviceWidth="false"
+  OutputAnalyticsServer="https://doifirefighterlawenforcementtm.api.madcapflare.com/"
+  LiveHelpType="Central"
+  OutputAnalyticsKey="fcb25868-b6fa-4ab6-84f2-5fd7d7ce7676">
+  <PrintedOutput
+    CollapseMargins="true"
+    GenerateTOCProxy="true"
+    GenerateIndexProxy="true"
+    GenerateGlossaryProxy="true" />
+  <MicroContentSearch>
+    <FeaturedSnippets
+      type="AllFiles"
+      numberOfResults="1">
+      <microContentSubset />
+    </FeaturedSnippets>
+    <KnowledgePanel
+      type="Empty"
+      numberOfResults="1">
+      <microContentSubset />
+    </KnowledgePanel>
+  </MicroContentSearch>
+  <Destinations>
+    <Destination
+      Link="/Destinations/Flare Online.fldes"
+      Publish="true"
+      IsResource="true" />
+  </Destinations>
+  <MetaTags
+    Enabled="true">
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="frame-ancestors *" />
+  </MetaTags>
+</CatapultTarget>

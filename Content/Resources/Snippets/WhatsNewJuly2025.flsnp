@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">
+    <head>
+    </head>
+    <body>
+        <h3><span>WFDSS NextGen 2025 Release Update</span>
+        </h3>
+        <p><i style="font-size: 10pt;">July 2025</i>
+        </p>
+        <p>As we pass the 90-day mark of the implementation of WFDSS NG as the system of record for Federal wildland fire incidents, the WFDSS team has been as busy as ever with a focus on improving user experience and adding functionality.</p>
+        <h4>WHAT'S NEW?</h4>
+        <p>On June 12th, WFDSS v1.0.2 was released, marking the second minor release after the initial v1.0 release. Minor releases generally address identified bugs and application maintenance and updates. The Release Notes can be found on the WFDSS Homepage under What’s New.  The team is working to provide new releases every 4-6 weeks going forward to be responsive to the field.</p>
+        <h4>WHAT WE'RE WORKING ON</h4>
+        <p>The development team is working on the automated system validation of required elements of the decision, incorporating the Fire Modeling Services Framework v2 for more agile modeling, updating URLs, displaying FSPro status updates, coverage validation for LANDFIRE data layers, and an upgrade to the ArcServer. The first pieces of the second fire behavior model (FARSITE) are also starting to move through the system.</p>
+        <p>The features we are excited to release later in 2025 include approving decisions with multiple approvers, incorporating the remaining fire behavior models (FlamMap and MTT), the ability to copy an analysis, User and System Notifications, Incident History, creating an incident in EDU (Non-IRWIN records), ERC climatology graphs, and more!</p>
+        <p>The services that WFDSS relies on are also undergoing enhancements and we look forward to connecting to FMSF v2, FEMS 3.2 and LFPS upgrades. It takes a lot of communication between the teams to keep the systems and services aligned - <b>we couldn’t do it without them!</b></p>
+    </body>
+</html>

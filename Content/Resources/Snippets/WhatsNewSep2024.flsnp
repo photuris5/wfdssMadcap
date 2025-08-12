@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">
+    <head>
+    </head>
+    <body>
+        <h3><span>WFDSS NextGen’s First Production Release is Planned for Spring 2025!</span>
+        </h3>
+        <p><i style="font-size: 10pt;">September 2024</i>
+        </p>
+        <p><span>Over the next 6 months there will be many moving parts that will need to come together to meet the planned release date window. As a result, the exact release date will be flexible based on several interrelated factors including:</span>
+        </p>
+        <ul>
+            <li><span>The provisioning, configuration and access of the production environments: Operational Acceptance Testing (OAT), Training (EDU), and Production (PROD)</span>
+            </li>
+            <li><span>&#160;User Access to User Acceptance Testing (UAT) and Training (EDU)</span>
+            </li>
+            <li><span>Minimum Viable Product (MVP) Completion&#160;</span>
+            </li>
+            <li><span>Interoperability testing, individual system updates and availability of several dependent services and applications including the Fire Environment Mapping Service (FEMS), the LANDFIRE Production Service (LFPS), the Fire Modeling Service Framework (FMSF), the Wildland Fire Application Portal (FAMAuth), and the Spatial Fire Planning Service (SPFS), to name a few.&#160;</span>
+            </li>
+        </ul>
+        <p><span>Through the fall, winter and into the spring, users will be getting frequent communication keeping them up to date on what is happening in regard to the factors above. In order to stay informed, please keep an eye out for emails from WFDSS announcing system demos, feature feedback sessions, trainings and suggested preparations for the 2025 season. &#160;<span> If you are interested in providing feedback or signing up for a user group, you can find more information on the </span><a href="../../../../../../../../Content/Home.htm" alt="Home Page" title="Home Page">WFDSS NextGen Home/Help Page</a>.</span>
+        </p>
+        <p>&#160;</p>
+        <p MadCap:conditions="Default.ADMIN ONLY"><b><span><MadCap:annotation MadCap:comment="Gina - can we embed the FAQ on MVP here or link to the MVP topic below? " MadCap:createDate="2024-09-23T12:04:28.880Z" MadCap:creator="Sam Amato" MadCap:creatorCentralUserId="555a1efd-b515-4c3d-8dad-f1742c76ac32" MadCap:editDate="2024-09-26T02:21:13.234Z" MadCap:editor="Sam Amato" MadCap:initials="SA">Curious about what the “MVP” for the first release of  WFSS NextGen will be?</MadCap:annotation>&#160;</span></b>
+        </p>
+        <p MadCap:conditions="Default.ADMIN ONLY"><span><MadCap:annotation MadCap:comment="Link to the MVP topic" MadCap:createDate="2024-09-26T02:12:45.170Z" MadCap:creator="Sam Amato" MadCap:creatorCentralUserId="555a1efd-b515-4c3d-8dad-f1742c76ac32" MadCap:editDate="2024-09-26T02:13:23.475Z" MadCap:editor="Sam Amato" MadCap:initials="SA">Check out the Minimum Viable Product (MVP)</MadCap:annotation></span>
+        </p>
+    </body>
+</html>

@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultVariableSet>
+  <Variable
+    Comment=""
+    Name="FlamMap MTT"
+    EvaluatedDefinition="MTT Fire Spread">MTT Fire Spread</Variable>
+  <Variable
+    Name="RANDIG"
+    Comment=""
+    EvaluatedDefinition="Landscape Burn Probability">Landscape Burn Probability</Variable>
+</CatapultVariableSet>

@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultTarget
+  Version="2"
+  Comment="MadCap HTML5 Target"
+  Type="WebHelp2"
+  Destinations=""
+  GlossaryTermConversion="marked"
+  MasterPage="/Content/Resources/TemplatePages/Other-Topics.flmsp"
+  DefaultUrl="/Content/Home.htm"
+  ConditionTagExpression="include[&quot;Default.Needs Additional Edits&quot; or &quot;Default.QA ONLY&quot; or Default.ScreenOnly or sf_FireApp.WFDSS], exclude[&quot;Default.ADMIN ONLY&quot; or Default.Mobile or Default.PrintOnly or Default.Tablet or Default.Web or sf_FireApp.IFTDSS]"
+  ShowMadCapBacklink="false"
+  MasterToc="/Project/TOCs/Online.fltoc"
+  GetLatestBeforeCompile="false"
+  Skin="/Project/Skins/Side-Navigation.flskn"
+  TopNavTocPath="false"
+  MoveOutputContentToRoot="false">
+  <PrintedOutput
+    CollapseMargins="true"
+    GenerateTOCProxy="true"
+    GenerateIndexProxy="true"
+    GenerateGlossaryProxy="true" />
+  <MicroContentSearch>
+    <FeaturedSnippets
+      type="AllFiles"
+      numberOfResults="1">
+      <microContentSubset />
+    </FeaturedSnippets>
+    <KnowledgePanel
+      type="Empty"
+      numberOfResults="1">
+      <microContentSubset />
+    </KnowledgePanel>
+  </MicroContentSearch>
+  <Destinations>
+    <Destination
+      Link="/Destinations/Central.fldes"
+      Publish="true"
+      IsResource="true" />
+  </Destinations>
+</CatapultTarget>

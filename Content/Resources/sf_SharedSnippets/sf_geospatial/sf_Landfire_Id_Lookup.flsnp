@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">
+    <head>
+    </head>
+    <body>
+        <p>LANDFIRE Data Products will return a value, rather than a name, when using the Identify widget, similar to the image below. This value may be crosswalked to a name using one of the applicable csv spreadsheets linked at the bottom of this topic. For Example, looking up the EVT value of 7016 in the EVT spreadsheet, shows this EVT to be "Colorado Plateau Pinyon-Juniper Woodland"</p>
+        <p>
+            <img src="../../Images/sf_Shared/sf_Geospatial/sf_IFTDSS_Id_LandfireEvt_exp.png" alt="Identify window displaying teh EVT as a numerial value." class="border" />
+        </p>
+        <h2>LANDFIRE&#160;Spreadsheets</h2>
+        <p>Click on a link below to download the appropriate spreadsheet:</p>
+        <ul>
+            <li>
+                <p><a href="https://www.landfire.gov/sites/default/files/CSV/LF2023/LF23_CFFD_240.csv">Canadian Forest Fire Danger Rating System (CFFDRS)</a> *</p>
+            </li>
+            <li>
+                <p><a href="https://landfire.gov/sites/default/files/CSV/LF2023/LF23_CBD_240.csv">Forest Canopy Base Height (CBD)</a>
+                </p>
+            </li>
+            <li>
+                <p><a href="https://landfire.gov/sites/default/files/CSV/LF2023/LF23_CBH_240.csv">Forest Canopy Base Height (CBH)</a>
+                </p>
+            </li>
+            <li>
+                <p><a href="https://landfire.gov/sites/default/files/CSV/LF2023/LF23_CC_240.csv">Forest Canopy Cover (CC)</a>
+                </p>
+            </li>
+            <li>
+                <p><a href="https://landfire.gov/sites/default/files/CSV/LF2023/LF23_CH_240.csv">Forest Canopy Height (CH)</a>
+                </p>
+            </li>
+            <li>
+                <p><a href="https://landfire.gov/sites/default/files/CSV/LF2023/LF23_EVH_240.csv">Existing Vegetation Height (EVH)</a>
+                </p>
+            </li>
+            <li>
+                <p><a href="https://landfire.gov/sites/default/files/CSV/LF2023/LF23_EVT_240.csv">Existing Vegetation Type (EVT)</a>
+                </p>
+            </li>
+            <li>
+                <p><a href="https://landfire.gov/sites/default/files/CSV/LF2023/LF23_F13_240.csv">Fire Behavior Fuel Model 13 (FBFM13)</a>
+                </p>
+            </li>
+            <li>
+                <p><a href="https://landfire.gov/sites/default/files/CSV/LF2023/LF23_F40_240.csv">Fire Behavior Fuel Model 40 (FBFM40)</a>
+                </p>
+            </li>
+            <li>
+                <p><a href="https://landfire.gov/sites/default/files/CSV/LF2023/LF23_FCCS_240.csv">Fuel Characterization Classification System (FCCS)</a>
+                </p>
+            </li>
+            <li>
+                <p><a href="https://landfire.gov/sites/default/files/CSV/LF2023/LF23_VCC_240.csv">Vegetation Condition Class (VCC)</a>
+                </p>
+            </li>
+            <li>
+                <p><a href="https://landfire.gov/sites/default/files/CSV/LF2023/LF23_VDep_240.csv">Vegetation Departure Index (VDEP)</a>
+                </p>
+            </li>
+        </ul>
+        <p>* CFFDRS is only available for Alaska.</p>
+    </body>
+</html>

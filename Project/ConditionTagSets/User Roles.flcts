@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultConditionTagSet>
+  <ConditionTag
+    BackgroundColor="#ff1493"
+    Name="Fire Behavior Analyst"
+    Comment="Access to every incident" />
+  <ConditionTag
+    BackgroundColor="#7fff00"
+    Name="Admin"
+    Comment="" />
+  <ConditionTag
+    BackgroundColor="#00ffff"
+    Name="Viewer"
+    Comment="" />
+  <ConditionTag
+    BackgroundColor="#ffebcd"
+    Name="General User"
+    Comment="" />
+  <ConditionTag
+    BackgroundColor="#5f9ea0"
+    Name="Data Manager"
+    Comment="" />
+  <ConditionTag
+    BackgroundColor="#ffff00"
+    Name="Support"
+    Comment="" />
+  <ConditionTag
+    BackgroundColor="#ffa500"
+    Name="Geographic Area Manager"
+    Comment="" />
+  <ConditionTag
+    BackgroundColor="#ff0000"
+    Name="Incident Editor"
+    Comment="" />
+  <ConditionTag
+    BackgroundColor="#0000ff"
+    Name="Lead Incident Editor"
+    Comment="" />
+  <ConditionTag
+    BackgroundColor="#008000"
+    Name="Incident Approver"
+    Comment="" />
+</CatapultConditionTagSet>

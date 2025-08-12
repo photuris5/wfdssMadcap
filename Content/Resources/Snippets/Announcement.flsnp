@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">
+    <head>
+        <link href="" rel="stylesheet" type="text/css" />
+    </head>
+    <body>
+        <div class="announce">
+            <h2>WFDSS&#160;Alerts</h2>
+            <MadCap:dropDown>
+                <MadCap:dropDownHead>
+                    <MadCap:dropDownHotspot>Fire Safety Spatial Data Outage August 14-17</MadCap:dropDownHotspot>
+                </MadCap:dropDownHead>
+                <MadCap:dropDownBody>
+                    <p>There will be scheduled maintenance starting Thursday, August 14, at 6 p.m.(Eastern) thru Sunday, August 17, at 11:59 p.m. (Eastern) resulting in the outage of the the Potential Control Location (PCL) and National Risk Assessment (Assets and Drinking Water cNVC) layers in the Fire Safety group of the layer list.   This will also impact the values summarized in Spatial Inventory for those data sources.  Please plan your work accordingly.</p>
+                </MadCap:dropDownBody>
+            </MadCap:dropDown>
+            <MadCap:dropDown>
+                <MadCap:dropDownHead>
+                    <MadCap:dropDownHotspot>EDU Unavailable Beginning August 13</MadCap:dropDownHotspot>
+                </MadCap:dropDownHead>
+                <MadCap:dropDownBody>
+                    <p>The WFDSS EDU application will not have contact with the Integrated Reporting of Wildfire Information (IRWIN) system starting Wednesday, August 13th through Thursday, August 14th and will therefore be <b>unavailable for training use</b>.  Existing training incidents will temporarily lose connection with IRWIN records and become inaccessible.  Connection is expected to be restored no later than August 15th, following the WFDSS v1.0.5 deployment.  Please plan accordingly.</p>
+                </MadCap:dropDownBody>
+            </MadCap:dropDown>
+            <MadCap:dropDown>
+                <MadCap:dropDownHead>
+                    <MadCap:dropDownHotspot>Unable to Start Decisions in WFDSS EDU</MadCap:dropDownHotspot>
+                </MadCap:dropDownHead>
+                <MadCap:dropDownBody>
+                    <p>Users are unable to start decisions for incidents that have been created in the WFDSS EDU application using the New Incident map widget. This is very high-priority functionality and the WFDSS team continues to work toward a resolution. In the interim, it is still possible, although not simple, to create an incident for use in the EDU environment through a connected system. WFDSS EDU reads from IRWIN OAT/next; several systems have testing/training applications that writes to IRWIN OAT/next and can be used to create an incident. Best practice is to work with your local dispatch to ensure incidents are appropriately created for use in WFDSS EDU.</p>
+                </MadCap:dropDownBody>
+            </MadCap:dropDown>
+        </div>
+    </body>
+</html>
